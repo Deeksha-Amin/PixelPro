@@ -22,7 +22,7 @@ export const PromptInput = ({ value, onChange, disabled }: PromptInputProps) => 
       <Textarea
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        placeholder="e.g., A modern login form with email and password fields, social login buttons, and a forgot password link..."
+        placeholder={"Describe your component (e.g., 'A pricing card with 3 tiers')"}
         className="min-h-[140px] resize-none bg-input border-border focus:border-primary focus:ring-primary/20 placeholder:text-muted-foreground/60 font-sans"
         disabled={disabled}
       />
